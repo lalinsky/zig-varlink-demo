@@ -1,0 +1,12 @@
+# A small demo interface.
+interface org.example.demo
+
+# Returns the string it was given.
+method Ping(ping: string) -> (pong: string)
+
+# Counts from 1 to `upto`, sending one reply per number.
+# Must be called with "more".
+method Count(upto: int) -> (value: int)
+
+# `upto` was larger than the service allows.
+error LimitExceeded (max: int)
